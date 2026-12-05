@@ -1,0 +1,774 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: zinn-order-updates\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : (((n == 1)) && ((0 == 0))) ? 0 : 2);\n"
+"X-Domain: zinn-order-updates\n"
+"X-Generator: scripts/wp-i18n-translate.py\n"
+
+#. Plugin Name of the plugin
+#: zinn-order-updates.php
+#: includes/class-zinn-order-updates-abilities.php:75
+#: includes/class-zinn-order-updates-admin.php:34
+#: includes/class-zinn-order-updates-admin.php:128
+#: includes/class-zinn-order-updates-help.php:45
+msgid "Zinn® Order Updates"
+msgstr "Zinn® Order Updates"
+
+#. Plugin URI of the plugin
+#: zinn-order-updates.php
+msgid "https://zinndigital.com/wordpress-plugins/zinn-order-updates"
+msgstr "https://zinndigital.com/wordpress-plugins/zinn-order-updates"
+
+#. Description of the plugin
+#: zinn-order-updates.php
+msgid "SMS and WhatsApp order updates for your store, sent through Zinn® Campaigns under your store's own name. Connect in one click; no keys to paste."
+msgstr "Atualizações de encomendas por SMS e WhatsApp para a sua loja, enviadas através do Zinn® Campaigns com o nome da sua própria loja. Ligue com um clique; sem chaves para colar."
+
+#. Author of the plugin
+#: zinn-order-updates.php
+msgid "Neil Lock — CEO, Zinn Digital® Ltd"
+msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
+
+#. Author URI of the plugin
+#: zinn-order-updates.php
+msgid "https://zinndigital.com"
+msgstr "https://zinndigital.com"
+
+#: includes/class-zinn-order-updates-abilities.php:76
+msgid "Read and send SMS and WhatsApp order updates for this store."
+msgstr "Leia e envie atualizações de encomendas por SMS e WhatsApp para esta loja."
+
+#: includes/class-zinn-order-updates-abilities.php:91
+msgid "The WooCommerce order ID."
+msgstr "O ID da encomenda do WooCommerce."
+
+#: includes/class-zinn-order-updates-abilities.php:97
+msgid "Get order messages"
+msgstr "Obter mensagens da encomenda"
+
+#: includes/class-zinn-order-updates-abilities.php:98
+msgid "Lists every SMS or WhatsApp update for one order, newest first, with its outcome. The phone number is masked."
+msgstr "Lista todas as atualizações por SMS ou WhatsApp de uma encomenda, da mais recente para a mais antiga, com o respetivo resultado. O número de telefone está oculto."
+
+#: includes/class-zinn-order-updates-abilities.php:130
+msgid "Send an order update"
+msgstr "Enviar uma atualização da encomenda"
+
+#: includes/class-zinn-order-updates-abilities.php:131
+msgid "Sends one approved order update (never free text) to the shopper of the order, only if they agreed to receive it. Reusing a request_id never sends twice."
+msgstr "Envia uma atualização de encomenda aprovada (nunca texto livre) ao cliente da encomenda, apenas se este tiver concordado em recebê-la. A reutilização de um request_id nunca envia duas vezes."
+
+#: includes/class-zinn-order-updates-abilities.php:140
+msgid "Which approved update to send."
+msgstr "Qual atualização aprovada enviar."
+
+#: includes/class-zinn-order-updates-abilities.php:145
+msgid "A unique ID for this send (8 to 64 letters, digits, dots, dashes or underscores). Send the same ID again to retry safely."
+msgstr "Um ID único para este envio (8 a 64 letras, dígitos, pontos, hífenes ou sublinhados). Envie o mesmo ID novamente para tentar de novo em segurança."
+
+#: includes/class-zinn-order-updates-abilities.php:150
+msgid "Optional https tracking link for a shipped update."
+msgstr "Hiperligação de rastreio https opcional para uma atualização enviada."
+
+#: includes/class-zinn-order-updates-abilities.php:181
+msgid "Get connection health"
+msgstr "Obter estado da ligação"
+
+#: includes/class-zinn-order-updates-abilities.php:182
+msgid "Shows whether this store is connected to Zinn® Campaigns and what Zinn® Campaigns sees for it."
+msgstr "Mostra se esta loja está ligada ao Zinn® Campaigns e o que o Zinn® Campaigns vê para ela."
+
+#: includes/class-zinn-order-updates-abilities.php:250
+msgid "Choose one of the approved order updates."
+msgstr "Escolha uma das atualizações de encomendas aprovadas."
+
+#: includes/class-zinn-order-updates-abilities.php:253
+msgid "The request ID must be 8 to 64 letters, digits, dots, dashes or underscores."
+msgstr "O ID do pedido tem de ter entre 8 e 64 letras, dígitos, pontos, hífenes ou sublinhados."
+
+#: includes/class-zinn-order-updates-abilities.php:292
+msgid "Connect this store to Zinn® Campaigns first."
+msgstr "Ligue primeiro esta loja ao Zinn® Campaigns."
+
+#: includes/class-zinn-order-updates-abilities.php:296
+msgid "There is no order with that ID on this store."
+msgstr "Não existe nenhuma encomenda com esse ID nesta loja."
+
+#: includes/class-zinn-order-updates-abilities.php:309
+msgid "Zinn® Campaigns could not be reached. Try again in a minute."
+msgstr "Não foi possível aceder ao Zinn® Campaigns. Tente novamente dentro de um minuto."
+
+#: includes/class-zinn-order-updates-abilities.php:317
+msgid "Zinn® Campaigns refused the request."
+msgstr "O Zinn® Campaigns recusou o pedido."
+
+#: includes/class-zinn-order-updates-admin.php:35
+msgid "Order Updates"
+msgstr "Atualizações da encomenda"
+
+#: includes/class-zinn-order-updates-admin.php:89
+msgid "Your store is connected to Zinn® Campaigns."
+msgstr "A sua loja está ligada ao Zinn® Campaigns."
+
+#: includes/class-zinn-order-updates-admin.php:90
+msgid "Your store is disconnected. No messages will be sent."
+msgstr "A sua loja está desligada. Não serão enviadas mensagens."
+
+#: includes/class-zinn-order-updates-admin.php:91
+msgid "That connection took too long or was started in another browser. Press Connect again."
+msgstr "Essa ligação demorou demasiado tempo ou foi iniciada noutro navegador. Prima Ligar novamente."
+
+#: includes/class-zinn-order-updates-admin.php:92
+msgid "Zinn® did not accept the connection. Press Connect again; if it keeps failing, contact Zinn® support."
+msgstr "O Zinn® não aceitou a ligação. Prima Ligar novamente; se continuar a falhar, contacte o suporte do Zinn®."
+
+#: includes/class-zinn-order-updates-admin.php:93
+msgid "Your site could not reach Zinn®. Check that your host allows outgoing connections, then press Connect again."
+msgstr "O seu site não conseguiu contactar a Zinn®. Verifique se o seu alojamento permite ligações de saída e, em seguida, prima Ligar novamente."
+
+#: includes/class-zinn-order-updates-admin.php:128
+#: includes/class-zinn-order-updates-help.php:58
+#: includes/class-zinn-order-updates-help.php:59
+msgid "Help"
+msgstr "Ajuda"
+
+#: includes/class-zinn-order-updates-admin.php:131
+msgid "Send your customers SMS and WhatsApp updates about their orders, under your store's own name, paid from your Zinn® credit."
+msgstr "Envie aos seus clientes atualizações por SMS e WhatsApp sobre as encomendas deles, em nome da sua própria loja, pagas a partir do seu saldo Zinn®."
+
+#: includes/class-zinn-order-updates-admin.php:132
+msgid "Connect opens Zinn® in this window. Sign in or create an account, approve this store, and you come straight back here. You never paste a key."
+msgstr "Ligar abre o Zinn® nesta janela. Inicie sessão ou crie uma conta, aprove esta loja e regressará diretamente aqui. Nunca terá de colar uma chave."
+
+#: includes/class-zinn-order-updates-admin.php:133
+msgid "Connect to Zinn® Campaigns"
+msgstr "Ligar ao Zinn® Campaigns"
+
+#: includes/class-zinn-order-updates-admin.php:139
+msgid "Connected, but Zinn® could not be reached just now. We will try again shortly."
+msgstr "Ligado, mas não foi possível contactar o Zinn® neste momento. Iremos tentar novamente em breve."
+
+#: includes/class-zinn-order-updates-admin.php:144
+msgid "Store"
+msgstr "Loja"
+
+#: includes/class-zinn-order-updates-admin.php:150
+msgid "Connected"
+msgstr "Ligado"
+
+#: includes/class-zinn-order-updates-admin.php:155
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-order-updates-admin.php:157
+msgid "Open for your account"
+msgstr "Aberto para a sua conta"
+
+#: includes/class-zinn-order-updates-admin.php:158
+msgid "Not open for your account yet. Zinn® will e-mail you when it is."
+msgstr "Ainda não está disponível para a sua conta. A Zinn® enviar-lhe-á um e-mail quando estiver."
+
+#: includes/class-zinn-order-updates-admin.php:162
+msgid "Disconnect"
+msgstr "Desligar"
+
+#: includes/class-zinn-order-updates-connect.php:77
+msgid "You are not allowed to connect this store."
+msgstr "Não tem permissão para ligar esta loja."
+
+#: includes/class-zinn-order-updates-connect.php:152
+msgid "You are not allowed to disconnect this store."
+msgstr "Não tem permissão para desligar esta loja."
+
+#: includes/class-zinn-order-updates-events.php:83
+msgid "Send me order updates by SMS to my phone number. Message and data rates may apply. Reply STOP to stop."
+msgstr "Envie-me atualizações da encomenda por SMS para o meu número de telefone. Podem aplicar-se tarifas de mensagens e dados. Responda STOP para parar."
+
+#: includes/class-zinn-order-updates-help.php:46
+msgid "Connection"
+msgstr "Ligação"
+
+#: includes/class-zinn-order-updates-help.php:98
+msgid "You are not allowed to do that."
+msgstr "Não tem autorização para fazer isso."
+
+#: includes/class-zinn-order-updates-help.php:225
+msgid "Thank you. You can now ask for help and send reports to Zinn® support."
+msgstr "Obrigado. Pode agora pedir ajuda e enviar relatórios para o suporte da Zinn®."
+
+#: includes/class-zinn-order-updates-help.php:226
+msgid "Consent withdrawn. Nothing is sent to Zinn® support until you agree again."
+msgstr "Consentimento retirado. Nada será enviado para o suporte da Zinn® até que concorde novamente."
+
+#: includes/class-zinn-order-updates-help.php:227
+#: includes/class-zinn-order-updates-help.php:367
+msgid "The Zinn® AI could not answer just now. Send your question to the team below; a person will reply."
+msgstr "A IA da Zinn® não conseguiu responder neste momento. Envie a sua pergunta à equipa abaixo; uma pessoa irá responder."
+
+#: includes/class-zinn-order-updates-help.php:228
+msgid "Glad that solved it."
+msgstr "Ainda bem que isso resolveu o problema."
+
+#. translators: %s: the ticket reference, such as ZT-7KQ3MX.
+#: includes/class-zinn-order-updates-help.php:230
+#, php-format
+msgid "Sent. Your ticket is %s; the team replies here and by e-mail."
+msgstr "Enviado. O seu pedido de suporte é %s; a equipa responde aqui e por e-mail."
+
+#: includes/class-zinn-order-updates-help.php:231
+msgid "Fill in the subject, the message and, while your store is not connected, your e-mail address."
+msgstr "Preencha o assunto, a mensagem e, enquanto a sua loja não estiver ligada, o seu endereço de email."
+
+#: includes/class-zinn-order-updates-help.php:232
+msgid "Zinn® did not accept the ticket. Check the fields and try again; if it keeps failing, e-mail support@zinndigital.com."
+msgstr "O Zinn® não aceitou o pedido de suporte. Verifique os campos e tente novamente; se continuar a falhar, envie um e-mail para support@zinndigital.com."
+
+#: includes/class-zinn-order-updates-help.php:233
+msgid "Too many requests in a short time. Wait a few minutes and try again."
+msgstr "Demasiados pedidos num curto espaço de tempo. Aguarde alguns minutos e tente novamente."
+
+#: includes/class-zinn-order-updates-help.php:234
+msgid "Reply sent."
+msgstr "Resposta enviada."
+
+#: includes/class-zinn-order-updates-help.php:235
+msgid "That ticket is closed. Send a new ticket instead."
+msgstr "Esse pedido de suporte está fechado. Em vez disso, envie um novo pedido de suporte."
+
+#: includes/class-zinn-order-updates-help.php:236
+msgid "Your reply could not be sent. Try again in a moment."
+msgstr "A sua resposta não pôde ser enviada. Tente novamente dentro de momentos."
+
+#: includes/class-zinn-order-updates-help.php:251
+msgid "Waiting on Zinn® support"
+msgstr "A aguardar pelo suporte da Zinn®"
+
+#: includes/class-zinn-order-updates-help.php:253
+msgid "Waiting on you"
+msgstr "A aguardar a sua resposta"
+
+#: includes/class-zinn-order-updates-help.php:255
+msgid "Answered"
+msgstr "Respondido"
+
+#: includes/class-zinn-order-updates-help.php:257
+msgid "Closed"
+msgstr "Fechado"
+
+#: includes/class-zinn-order-updates-help.php:270
+msgid "Report a bug"
+msgstr "Reportar um erro"
+
+#: includes/class-zinn-order-updates-help.php:272
+msgid "Send feedback"
+msgstr "Enviar comentários"
+
+#: includes/class-zinn-order-updates-help.php:274
+msgid "Request a feature"
+msgstr "Pedir uma funcionalidade"
+
+#: includes/class-zinn-order-updates-help.php:276
+msgid "Ask for help"
+msgstr "Pedir ajuda"
+
+#: includes/class-zinn-order-updates-help.php:287
+msgid "Versions: WordPress, PHP, this plugin, WooCommerce (and whether it uses HPOS) and the supported plugins we detected"
+msgstr "Versões: WordPress, PHP, este plugin, WooCommerce (e se utiliza HPOS) e os plugins suportados que detetámos"
+
+#: includes/class-zinn-order-updates-help.php:289
+msgid "Your active theme and its version"
+msgstr "O seu tema ativo e a respetiva versão"
+
+#: includes/class-zinn-order-updates-help.php:291
+msgid "The list of installed plugins, their versions and whether each is active"
+msgstr "A lista dos plugins instalados, as suas versões e se cada um está ativo"
+
+#: includes/class-zinn-order-updates-help.php:293
+msgid "Connection: your store address, whether it is connected, this install's id and whether Zinn® answered its last check (never the store's token)"
+msgstr "Ligação: o endereço da sua loja, se está ligada, o ID desta instalação e se o Zinn® respondeu à sua última verificação (nunca o token da loja)"
+
+#: includes/class-zinn-order-updates-help.php:314
+msgid "Zinn® Order Updates: Help"
+msgstr "Zinn® Order Updates: Ajuda"
+
+#: includes/class-zinn-order-updates-help.php:328
+msgid "Withdraw my consent to send help requests"
+msgstr "Retirar o meu consentimento para enviar pedidos de ajuda"
+
+#: includes/class-zinn-order-updates-help.php:336
+msgid "Help here is answered by Zinn Digital® Ltd. Before anything leaves your site, this is exactly what is sent, and where:"
+msgstr "A ajuda aqui é fornecida pela Zinn Digital® Ltd. Antes de qualquer informação sair do seu site, é exatamente isto que é enviado e para onde:"
+
+#: includes/class-zinn-order-updates-help.php:338
+msgid "A question you type: sent to the Zinn® AI at api.zinndigital.com, which answers from the Zinn® help articles."
+msgstr "Uma questão que escrever: enviada para a IA do Zinn® em api.zinndigital.com, que responde a partir dos artigos de ajuda do Zinn®."
+
+#: includes/class-zinn-order-updates-help.php:339
+msgid "A ticket you send: its subject, your message, your admin language and a reply e-mail address, sent to Zinn® support."
+msgstr "Um pedido de suporte que enviar: o respetivo assunto, a sua mensagem, o seu idioma de administração e um endereço de email para resposta, enviados para o suporte da Zinn®."
+
+#: includes/class-zinn-order-updates-help.php:340
+msgid "Diagnostics: only the blocks you tick, each shown in full before you send. Never the store's token, passwords or your customers' details."
+msgstr "Diagnósticos: apenas os blocos que selecionar, cada um apresentado por extenso antes de enviar. Nunca o token da loja, palavras-passe ou os dados dos seus clientes."
+
+#: includes/class-zinn-order-updates-help.php:341
+msgid "Your tickets: while your store is connected, this screen reads your tickets and the team's replies from Zinn®."
+msgstr "Os seus pedidos de suporte: enquanto a sua loja estiver ligada, este ecrã lê os seus pedidos de suporte e as respostas da equipa a partir do Zinn®."
+
+#: includes/class-zinn-order-updates-help.php:343
+msgid "We record who agreed and when. You can withdraw at any time on this screen."
+msgstr "Registamos quem concordou e quando. Pode retirar o consentimento a qualquer momento neste ecrã."
+
+#: includes/class-zinn-order-updates-help.php:345
+msgid "Agree and continue"
+msgstr "Concordar e continuar"
+
+#: includes/class-zinn-order-updates-help.php:354
+msgid "Ask the Zinn® AI"
+msgstr "Pergunte à IA do Zinn®"
+
+#: includes/class-zinn-order-updates-help.php:356
+msgid "What do you need help with?"
+msgstr "Em que precisa de ajuda?"
+
+#: includes/class-zinn-order-updates-help.php:358
+msgid "Ask"
+msgstr "Perguntar"
+
+#: includes/class-zinn-order-updates-help.php:373
+msgid "Help articles"
+msgstr "Artigos de ajuda"
+
+#: includes/class-zinn-order-updates-help.php:388
+msgid "That solved it"
+msgstr "Isto resolveu"
+
+#: includes/class-zinn-order-updates-help.php:389
+msgid "Still need help? Send it to the team below."
+msgstr "Ainda precisa de ajuda? Envie-a para a equipa abaixo."
+
+#: includes/class-zinn-order-updates-help.php:401
+msgid "Send it to the Zinn® team"
+msgstr "Envie para a equipa da Zinn®"
+
+#: includes/class-zinn-order-updates-help.php:406
+msgid "What is it?"
+msgstr "O que é?"
+
+#: includes/class-zinn-order-updates-help.php:411
+msgid "Subject"
+msgstr "Assunto"
+
+#: includes/class-zinn-order-updates-help.php:412
+msgid "What happened? For a bug, the steps that show it."
+msgstr "O que aconteceu? No caso de um erro, os passos para o reproduzir."
+
+#: includes/class-zinn-order-updates-help.php:413
+msgid "Reply e-mail"
+msgstr "E-mail de resposta"
+
+#: includes/class-zinn-order-updates-help.php:416
+msgid "Leave empty to use the e-mail of the Zinn® member who connected this store."
+msgstr "Deixe em branco para utilizar o e-mail do membro da Zinn® que associou esta loja."
+
+#: includes/class-zinn-order-updates-help.php:420
+msgid "Your store is not connected, so the team replies by e-mail."
+msgstr "A sua loja não está ligada, pelo que a equipa responde por e-mail."
+
+#: includes/class-zinn-order-updates-help.php:423
+msgid "Diagnostics (optional). Tick a block to attach it; this is exactly what is sent."
+msgstr "Diagnóstico (opcional). Assinale um bloco para o anexar; isto é exatamente o que é enviado."
+
+#: includes/class-zinn-order-updates-help.php:430
+msgid "Send to Zinn® support"
+msgstr "Enviar para o suporte da Zinn®"
+
+#: includes/class-zinn-order-updates-help.php:439
+msgid "My tickets"
+msgstr "Os meus pedidos de suporte"
+
+#: includes/class-zinn-order-updates-help.php:441
+msgid "Connect your store to follow your tickets here. Until then the team replies by e-mail."
+msgstr "Ligue a sua loja para acompanhar os seus pedidos de suporte aqui. Até lá, a equipa responderá por email."
+
+#: includes/class-zinn-order-updates-help.php:446
+msgid "Your tickets could not be loaded just now. Try again in a moment."
+msgstr "Não foi possível carregar os seus pedidos de suporte de momento. Tente novamente dentro de instantes."
+
+#: includes/class-zinn-order-updates-help.php:451
+msgid "No tickets yet."
+msgstr "Ainda não há pedidos de suporte."
+
+#. translators: %s: the date and time of the reply.
+#: includes/class-zinn-order-updates-help.php:469
+#, php-format
+msgid "Zinn® support replied on %s:"
+msgstr "O suporte da Zinn® respondeu em %s:"
+
+#: includes/class-zinn-order-updates-help.php:476
+msgid "Your reply"
+msgstr "A sua resposta"
+
+#: includes/class-zinn-order-updates-help.php:478
+msgid "Send reply"
+msgstr "Enviar resposta"
+
+#: includes/class-zinn-order-updates-optin.php:91
+msgid "Zinn Digital®"
+msgstr "Zinn Digital®"
+
+#: includes/class-zinn-order-updates-optin.php:136
+msgid "Zinn® SMS and WhatsApp sign-up"
+msgstr "Subscrição de SMS e WhatsApp Zinn®"
+
+#: includes/class-zinn-order-updates-optin.php:145
+msgid "Lets visitors sign up for offers and news by SMS or WhatsApp. Unticked by default; marketing only."
+msgstr "Permite que os visitantes subscrevam ofertas e novidades por SMS ou WhatsApp. Desmarcado por predefinição; apenas marketing."
+
+#: includes/class-zinn-order-updates-optin.php:146
+msgid "Sign-up settings"
+msgstr "Definições de registo"
+
+#: includes/class-zinn-order-updates-optin.php:147
+msgid "Channel"
+msgstr "Canal"
+
+#: includes/class-zinn-order-updates-optin.php:151
+#: includes/class-zinn-order-updates-optin.php:265
+msgid "SMS"
+msgstr "SMS"
+
+#: includes/class-zinn-order-updates-optin.php:155
+#: includes/class-zinn-order-updates-optin.php:266
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/class-zinn-order-updates-optin.php:159
+msgid "Visitor chooses SMS or WhatsApp"
+msgstr "O visitante escolhe SMS ou WhatsApp"
+
+#: includes/class-zinn-order-updates-optin.php:168
+msgid "Zinn® SMS offers consent"
+msgstr "Consentimento para ofertas por SMS da Zinn®"
+
+#: includes/class-zinn-order-updates-optin.php:168
+msgid "Zinn® WhatsApp offers consent"
+msgstr "Consentimento para ofertas por WhatsApp da Zinn®"
+
+#: includes/class-zinn-order-updates-optin.php:169
+msgid "Records a marketing opt-in in Zinn® Campaigns for the phone number in this form."
+msgstr "Regista uma autorização de marketing no Zinn® Campaigns para o número de telefone neste formulário."
+
+#: includes/class-zinn-order-updates-optin.php:190
+msgid "Send me offers and news on WhatsApp to this number. Optional; unsubscribe any time."
+msgstr "Envie-me ofertas e novidades por WhatsApp para este número. Opcional; cancele a subscrição a qualquer momento."
+
+#: includes/class-zinn-order-updates-optin.php:191
+msgid "Send me offers and news by SMS to this number. Optional; unsubscribe any time by replying STOP. Message and data rates may apply."
+msgstr "Envie-me ofertas e novidades por SMS para este número. Opcional; cancele a subscrição a qualquer momento respondendo STOP. Podem aplicar-se tarifas de mensagens e dados."
+
+#: includes/class-zinn-order-updates-optin.php:249
+msgid "Connect this store to Zinn® Campaigns to show this sign-up form."
+msgstr "Ligue esta loja ao Zinn® Campaigns para mostrar este formulário de inscrição."
+
+#: includes/class-zinn-order-updates-optin.php:261
+#: includes/class-zinn-order-updates-preferences.php:393
+msgid "Mobile number"
+msgstr "Número de telemóvel"
+
+#: includes/class-zinn-order-updates-optin.php:264
+msgid "How should we send them?"
+msgstr "Como devemos enviá-los?"
+
+#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:408
+msgid "Send me offers and news by the channel I chose above. Optional; unsubscribe any time."
+msgstr "Envie-me ofertas e novidades pelo canal que escolhi acima. Opcional; cancele a subscrição a qualquer momento."
+
+#: includes/class-zinn-order-updates-optin.php:273
+msgid "Leave this empty"
+msgstr "Deixe este campo em branco"
+
+#: includes/class-zinn-order-updates-optin.php:281
+msgid "Sign up"
+msgstr "Registar-se"
+
+#: includes/class-zinn-order-updates-optin.php:293
+msgid "Thank you, you are signed up. You can unsubscribe any time."
+msgstr "Obrigado, a sua inscrição foi feita. Pode cancelar a subscrição a qualquer momento."
+
+#: includes/class-zinn-order-updates-optin.php:295
+msgid "Please enter your mobile number with its country code, for example +44 7700 900123."
+msgstr "Por favor, introduza o seu número de telemóvel com o respetivo indicativo do país, por exemplo +44 7700 900123."
+
+#: includes/class-zinn-order-updates-optin.php:297
+msgid "Please tick the box to agree."
+msgstr "Por favor, assinale a caixa para concordar."
+
+#: includes/class-zinn-order-updates-optin.php:299
+msgid "This form was open for a long time. Please reload the page and send it again."
+msgstr "Este formulário esteve aberto durante muito tempo. Por favor, recarregue a página e envie novamente."
+
+#: includes/class-zinn-order-updates-optin.php:301
+msgid "Too many sign-ups from here. Please wait a few minutes and try again."
+msgstr "Demasiados registos a partir daqui. Por favor, aguarde alguns minutos e tente novamente."
+
+#: includes/class-zinn-order-updates-optin.php:303
+msgid "We could not save your sign-up. Please check your number and try again."
+msgstr "Não foi possível guardar a sua inscrição. Por favor, verifique o seu número e tente novamente."
+
+#. translators: URL slug of the My Account tab where shoppers manage their text messages. Lower case, no spaces.
+#: includes/class-zinn-order-updates-preferences.php:102
+msgctxt "my account endpoint slug"
+msgid "messages"
+msgstr "mensagens"
+
+#: includes/class-zinn-order-updates-preferences.php:154
+msgid "Messages"
+msgstr "Mensagens"
+
+#: includes/class-zinn-order-updates-preferences.php:320
+msgid "Text me updates about my orders"
+msgstr "Envie-me atualizações por SMS sobre as minhas encomendas"
+
+#: includes/class-zinn-order-updates-preferences.php:322
+msgid "Text me offers and news from this store"
+msgstr "Enviar-me ofertas e novidades desta loja por SMS"
+
+#: includes/class-zinn-order-updates-preferences.php:324
+msgid "Send me offers and news from this store on WhatsApp"
+msgstr "Enviar-me ofertas e novidades desta loja por WhatsApp"
+
+#: includes/class-zinn-order-updates-preferences.php:335
+msgid "Order received"
+msgstr "Encomenda recebida"
+
+#: includes/class-zinn-order-updates-preferences.php:336
+msgid "Payment received"
+msgstr "Pagamento recebido"
+
+#: includes/class-zinn-order-updates-preferences.php:337
+msgid "Order on hold"
+msgstr "Encomenda em espera"
+
+#: includes/class-zinn-order-updates-preferences.php:338
+msgid "Order shipped"
+msgstr "Encomenda enviada"
+
+#: includes/class-zinn-order-updates-preferences.php:339
+msgid "Order completed"
+msgstr "Encomenda concluída"
+
+#: includes/class-zinn-order-updates-preferences.php:340
+msgid "Ready for pickup"
+msgstr "Pronto para recolha"
+
+#: includes/class-zinn-order-updates-preferences.php:341
+msgid "Payment failed"
+msgstr "O pagamento falhou"
+
+#: includes/class-zinn-order-updates-preferences.php:342
+msgid "Order cancelled"
+msgstr "Encomenda cancelada"
+
+#: includes/class-zinn-order-updates-preferences.php:343
+msgid "Order refunded"
+msgstr "Encomenda reembolsada"
+
+#: includes/class-zinn-order-updates-preferences.php:345
+msgid "Order update"
+msgstr "Atualização da encomenda"
+
+#: includes/class-zinn-order-updates-preferences.php:352
+msgid "Your message settings cover the mobile number on your orders with this store. Use the number from one of your orders."
+msgstr "As suas definições de mensagens abrangem o número de telemóvel das suas encomendas nesta loja. Utilize o número de uma das suas encomendas."
+
+#: includes/class-zinn-order-updates-preferences.php:362
+msgid "Your message settings are saved."
+msgstr "As suas definições de mensagens foram guardadas."
+
+#: includes/class-zinn-order-updates-preferences.php:363
+msgid "Done. This store will not send you any more messages."
+msgstr "Concluído. Esta loja não lhe enviará mais mensagens."
+
+#: includes/class-zinn-order-updates-preferences.php:364
+msgid "Please enter a mobile number with its country code, for example +44 7700 900123."
+msgstr "Por favor, introduza um número de telemóvel com o respetivo indicativo do país, por exemplo, +44 7700 900123."
+
+#: includes/class-zinn-order-updates-preferences.php:365
+msgid "We could not save your settings just now. Please try again in a minute."
+msgstr "Não foi possível guardar as suas definições agora. Por favor, tente novamente dentro de um minuto."
+
+#: includes/class-zinn-order-updates-preferences.php:387
+msgid "Your message settings cannot be shown just now. Please try again in a minute."
+msgstr "As suas definições de mensagens não podem ser mostradas de momento. Por favor, tente novamente dentro de um minuto."
+
+#: includes/class-zinn-order-updates-preferences.php:395
+msgid "Messages from this store"
+msgstr "Mensagens desta loja"
+
+#: includes/class-zinn-order-updates-preferences.php:402
+msgid "Save"
+msgstr "Guardar"
+
+#: includes/class-zinn-order-updates-preferences.php:403
+msgid "Stop all messages"
+msgstr "Parar todas as mensagens"
+
+#: includes/class-zinn-order-updates-preferences.php:405
+msgid "Recent messages"
+msgstr "Mensagens recentes"
+
+#: includes/class-zinn-order-updates-preferences.php:408
+msgid "This store has not sent you any messages yet."
+msgstr "Esta loja ainda não lhe enviou nenhuma mensagem."
+
+#. translators: 1: what the message was about, e.g. "Order shipped", 2: the order number, 3: the date it was sent.
+#: includes/class-zinn-order-updates-preferences.php:417
+#, php-format
+msgid "%1$s, order %2$s, %3$s"
+msgstr "%1$s, encomenda %2$s, %3$s"
+
+#: includes/class-zinn-order-updates-preferences.php:445
+msgid "Sign in to manage the messages this store sends you."
+msgstr "Inicie sessão para gerir as mensagens que esta loja lhe envia."
+
+#: includes/class-zinn-order-updates-preferences.php:570
+#: includes/class-zinn-order-updates-preferences.php:584
+msgid "Zinn® message settings"
+msgstr "Definições de mensagens Zinn®"
+
+#: includes/class-zinn-order-updates-preferences.php:585
+msgid "Lets a signed-in shopper change the text messages your store sends them, stop them all, and see the last 20."
+msgstr "Permite a um cliente com sessão iniciada alterar as mensagens de texto que a sua loja lhe envia, pará-las todas e ver as últimas 20."
+
+#. translators: %s: the Zinn Digital trade mark, which is not translated.
+#: includes/class-zinn-order-updates-promo.php:363
+#: includes/class-zinn-order-updates-promo.php:421
+#, php-format
+msgid "%s — guides and services"
+msgstr "%s — guias e serviços"
+
+#: includes/class-zinn-order-updates-promo.php:378
+msgid "User guides"
+msgstr "Guias do utilizador"
+
+#. translators: %s: this plugin's name, e.g. "Zinn® Cache".
+#: includes/class-zinn-order-updates-promo.php:428
+#, php-format
+msgid "Read the %s user guide"
+msgstr "Leia o guia do utilizador do %s"
+
+#: includes/class-zinn-order-updates-promo.php:436
+msgid "Hide this"
+msgstr "Ocultar isto"
+
+#: includes/class-zinn-order-updates-promo.php:550
+msgid "Zinn® Pro Membership: every Pro plugin, one licence"
+msgstr "Adesão Zinn® Pro: todos os plugins Pro, uma licença"
+
+#. translators: %s: the lowest yearly price with its currency sign, e.g. "$149".
+#: includes/class-zinn-order-updates-promo.php:553
+#, php-format
+msgid "The Pro versions of Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache and Zinn® Backups, and every Pro plugin we release next, from %s a year. A second membership adds Zinn® Chat Pro."
+msgstr "As versões Pro do Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache e Zinn® Backups, e todos os plugins Pro que lançarmos a seguir, a partir de %s por ano. Uma segunda adesão adiciona o Zinn® Chat Pro."
+
+#: includes/class-zinn-order-updates-promo.php:562
+msgid "Zinn® hosting for WordPress"
+msgstr "Alojamento Zinn® para WordPress"
+
+#: includes/class-zinn-order-updates-promo.php:563
+msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
+msgstr "LiteSpeed, cópias de segurança diárias, migração gratuita e um painel de controlo concebido para quem gere mais do que um site."
+
+#: includes/class-zinn-order-updates-promo.php:569
+msgid "The Zinn® marketplace"
+msgstr "O marketplace da Zinn®"
+
+#: includes/class-zinn-order-updates-promo.php:570
+msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
+msgstr "Compre e venda sites estabelecidos, domínios e colocações de hiperligações, com o dinheiro guardado em segurança até que ambas as partes estejam satisfeitas."
+
+#: includes/class-zinn-order-updates-promo.php:617
+msgid "Zinn Hub® — hire people who do this for a living"
+msgstr "Zinn Hub® — contrate profissionais que fazem disto a sua vida"
+
+#: includes/class-zinn-order-updates-promo.php:618
+msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
+msgstr "O nosso marketplace global de freelancers: explore mais de 10 000 serviços prontos a utilizar de redatores, designers, programadores e especialistas em SEO, ou publique um projeto e receba propostas."
+
+#: includes/class-zinn-order-updates-updater.php:253
+msgid "See the Zinn Digital® release notes."
+msgstr "Consulte as notas de lançamento do Zinn Digital®."
+
+#: includes/class-zinn-order-updates-updater.php:302
+msgid "The Zinn® update service did not issue a download link for this update. Check that this site can reach the Zinn® platform, then try again."
+msgstr "O serviço de atualização Zinn® não forneceu uma ligação de transferência para esta atualização. Verifique se este site consegue comunicar com a plataforma Zinn® e, em seguida, tente novamente."
+
+#. translators: %s: the download error reported by WordPress.
+#: includes/class-zinn-order-updates-updater.php:316
+#, php-format
+msgid "The update could not be downloaded from the Zinn® update service (%s). Try again in a few minutes."
+msgstr "Não foi possível transferir a atualização a partir do serviço de atualizações Zinn® (%s). Tente novamente dentro de alguns minutos."
+
+#: includes/class-zinn-order-updates-updater.php:330
+msgid "The downloaded update failed its integrity check and was not installed."
+msgstr "A verificação de integridade da atualização descarregada falhou e a mesma não foi instalada."
+
+#: includes/class-zinn-order-updates-whatsapp.php:102
+#: includes/class-zinn-order-updates-whatsapp.php:155
+msgid "Order updates"
+msgstr "Atualizações da encomenda"
+
+#: includes/class-zinn-order-updates-whatsapp.php:142
+msgid "Opted in (yes or no)"
+msgstr "Optou por participar (sim ou não)"
+
+#: includes/class-zinn-order-updates-whatsapp.php:143
+msgid "Channel (SMS or WhatsApp)"
+msgstr "Canal (SMS ou WhatsApp)"
+
+#: includes/class-zinn-order-updates-whatsapp.php:144
+msgid "WhatsApp link"
+msgstr "Ligação do WhatsApp"
+
+#: includes/class-zinn-order-updates-whatsapp.php:165
+msgid "Message us on WhatsApp"
+msgstr "Envie-nos uma mensagem pelo WhatsApp"
+
+#: includes/class-zinn-order-updates-whatsapp.php:186
+#: includes/class-zinn-order-updates-whatsapp.php:211
+msgid "Zinn® WhatsApp button"
+msgstr "Botão WhatsApp Zinn®"
+
+#: includes/class-zinn-order-updates-whatsapp.php:212
+msgid "A button that opens a WhatsApp chat with your store. It shows only once your WhatsApp number is connected in Zinn® Campaigns."
+msgstr "Um botão que abre uma conversa de WhatsApp com a sua loja. Apenas é apresentado após o seu número de WhatsApp estar ligado no Zinn® Campaigns."
+
+#: includes/class-zinn-order-updates-whatsapp.php:213
+msgid "Button settings"
+msgstr "Definições do botão"
+
+#: includes/class-zinn-order-updates-whatsapp.php:214
+msgid "Button text"
+msgstr "Texto do botão"
+
+#: includes/class-zinn-order-updates-whatsapp.php:216
+msgid "Show to"
+msgstr "Mostrar a"
+
+#: includes/class-zinn-order-updates-whatsapp.php:220
+msgid "Everyone"
+msgstr "Todos"
+
+#: includes/class-zinn-order-updates-whatsapp.php:224
+msgid "Shoppers not yet getting order updates"
+msgstr "Os clientes ainda não estão a receber atualizações das encomendas"
+
+#: includes/class-zinn-order-updates-whatsapp.php:227
+msgid "Connect your WhatsApp number in Zinn® Campaigns to show this button. Until then it shows nothing on your site."
+msgstr "Ligue o seu número do WhatsApp no Zinn® Campaigns para apresentar este botão. Até lá, não apresentará nada no seu site."
