@@ -417,232 +417,232 @@ msgstr "మీ ప్రత్యుత్తరం"
 msgid "Send reply"
 msgstr "సమాధానం పంపండి"
 
-#: includes/class-zinn-order-updates-optin.php:85
+#: includes/class-zinn-order-updates-optin.php:91
 msgid "Zinn Digital®"
 msgstr "Zinn Digital®"
 
-#: includes/class-zinn-order-updates-optin.php:130
+#: includes/class-zinn-order-updates-optin.php:136
 msgid "Zinn® SMS and WhatsApp sign-up"
 msgstr "Zinn® SMS మరియు WhatsApp సైన్-అప్"
 
-#: includes/class-zinn-order-updates-optin.php:139
+#: includes/class-zinn-order-updates-optin.php:145
 msgid "Lets visitors sign up for offers and news by SMS or WhatsApp. Unticked by default; marketing only."
 msgstr "సందర్శకులు SMS లేదా WhatsApp ద్వారా ఆఫర్‌లు మరియు వార్తల కోసం సైన్ అప్ చేయడానికి అనుమతిస్తుంది. డిఫాల్ట్‌గా ఎంపిక చేయబడలేదు; మార్కెటింగ్ కోసం మాత్రమే."
 
-#: includes/class-zinn-order-updates-optin.php:140
+#: includes/class-zinn-order-updates-optin.php:146
 msgid "Sign-up settings"
 msgstr "నమోదు సెట్టింగ్‌లు"
 
-#: includes/class-zinn-order-updates-optin.php:141
+#: includes/class-zinn-order-updates-optin.php:147
 msgid "Channel"
 msgstr "ఛానెల్"
 
-#: includes/class-zinn-order-updates-optin.php:145
-#: includes/class-zinn-order-updates-optin.php:259
+#: includes/class-zinn-order-updates-optin.php:151
+#: includes/class-zinn-order-updates-optin.php:265
 msgid "SMS"
 msgstr "SMS"
 
-#: includes/class-zinn-order-updates-optin.php:149
-#: includes/class-zinn-order-updates-optin.php:260
+#: includes/class-zinn-order-updates-optin.php:155
+#: includes/class-zinn-order-updates-optin.php:266
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: includes/class-zinn-order-updates-optin.php:153
+#: includes/class-zinn-order-updates-optin.php:159
 msgid "Visitor chooses SMS or WhatsApp"
 msgstr "సందర్శకులు SMS లేదా WhatsApp ఎంచుకుంటారు"
 
-#: includes/class-zinn-order-updates-optin.php:162
+#: includes/class-zinn-order-updates-optin.php:168
 msgid "Zinn® SMS offers consent"
 msgstr "Zinn® SMS ఆఫర్ల సమ్మతి"
 
-#: includes/class-zinn-order-updates-optin.php:162
+#: includes/class-zinn-order-updates-optin.php:168
 msgid "Zinn® WhatsApp offers consent"
 msgstr "Zinn® WhatsApp ఆఫర్ల సమ్మతి"
 
-#: includes/class-zinn-order-updates-optin.php:163
+#: includes/class-zinn-order-updates-optin.php:169
 msgid "Records a marketing opt-in in Zinn® Campaigns for the phone number in this form."
 msgstr "ఈ ఫారమ్‌లోని ఫోన్ నంబర్ కోసం Zinn® Campaignsలో మార్కెటింగ్ ఆప్ట్-ఇన్‌ను నమోదు చేస్తుంది."
 
-#: includes/class-zinn-order-updates-optin.php:184
+#: includes/class-zinn-order-updates-optin.php:190
 msgid "Send me offers and news on WhatsApp to this number. Optional; unsubscribe any time."
 msgstr "ఈ నంబర్‌కు WhatsApp ద్వారా నాకు ఆఫర్‌లు మరియు వార్తలను పంపండి. ఐచ్ఛికం; ఎప్పుడైనా చందాను రద్దు చేసుకోండి."
 
-#: includes/class-zinn-order-updates-optin.php:185
+#: includes/class-zinn-order-updates-optin.php:191
 msgid "Send me offers and news by SMS to this number. Optional; unsubscribe any time by replying STOP. Message and data rates may apply."
 msgstr "నాకు ఈ నంబరుకు SMS ద్వారా ఆఫర్‌లు మరియు వార్తలను పంపండి. ఐచ్ఛికం; STOP అని ప్రత్యుత్తరం ఇవ్వడం ద్వారా ఎప్పుడైనా చందాను రద్దు చేసుకోండి. మెసేజ్ మరియు డేటా ఛార్జీలు వర్తించవచ్చు."
 
-#: includes/class-zinn-order-updates-optin.php:243
+#: includes/class-zinn-order-updates-optin.php:249
 msgid "Connect this store to Zinn® Campaigns to show this sign-up form."
 msgstr "ఈ సైన్-అప్ ఫారమ్‌ను చూపించడానికి ఈ స్టోర్‌ను Zinn® Campaignsకు కనెక్ట్ చేయండి."
 
-#: includes/class-zinn-order-updates-optin.php:255
-#: includes/class-zinn-order-updates-preferences.php:389
+#: includes/class-zinn-order-updates-optin.php:261
+#: includes/class-zinn-order-updates-preferences.php:393
 msgid "Mobile number"
 msgstr "మొబైల్ నంబర్"
 
-#: includes/class-zinn-order-updates-optin.php:258
+#: includes/class-zinn-order-updates-optin.php:264
 msgid "How should we send them?"
 msgstr "మేము వాటిని ఎలా పంపాలి?"
 
-#: includes/class-zinn-order-updates-optin.php:261
-#: includes/class-zinn-order-updates-optin.php:402
+#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:408
 msgid "Send me offers and news by the channel I chose above. Optional; unsubscribe any time."
 msgstr "పైన నేను ఎంచుకున్న ఛానెల్ ద్వారా నాకు ఆఫర్‌లు మరియు వార్తలను పంపండి. ఐచ్ఛికం; మీరు ఎప్పుడైనా సభ్యత్వాన్ని రద్దు చేసుకోవచ్చు."
 
-#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:273
 msgid "Leave this empty"
 msgstr "దీన్ని ఖాళీగా ఉంచండి"
 
-#: includes/class-zinn-order-updates-optin.php:275
+#: includes/class-zinn-order-updates-optin.php:281
 msgid "Sign up"
 msgstr "సైన్ అప్ చేయండి"
 
-#: includes/class-zinn-order-updates-optin.php:287
+#: includes/class-zinn-order-updates-optin.php:293
 msgid "Thank you, you are signed up. You can unsubscribe any time."
 msgstr "ధన్యవాదాలు, మీరు సైన్ అప్ అయ్యారు. మీరు ఎప్పుడైనా సభ్యత్వాన్ని రద్దు చేసుకోవచ్చు."
 
-#: includes/class-zinn-order-updates-optin.php:289
+#: includes/class-zinn-order-updates-optin.php:295
 msgid "Please enter your mobile number with its country code, for example +44 7700 900123."
 msgstr "దయచేసి దేశం కోడ్‌తో మీ మొబైల్ నంబర్‌ను నమోదు చేయండి, ఉదాహరణకు +44 7700 900123."
 
-#: includes/class-zinn-order-updates-optin.php:291
+#: includes/class-zinn-order-updates-optin.php:297
 msgid "Please tick the box to agree."
 msgstr "అంగీకరించడానికి దయచేసి బాక్స్‌ను ఎంచుకోండి."
 
-#: includes/class-zinn-order-updates-optin.php:293
+#: includes/class-zinn-order-updates-optin.php:299
 msgid "This form was open for a long time. Please reload the page and send it again."
 msgstr "ఈ ఫారమ్ చాలా సమయం పాటు తెరిచి ఉంది. దయచేసి పేజీని రీలోడ్ చేసి, దాన్ని మళ్లీ పంపండి."
 
-#: includes/class-zinn-order-updates-optin.php:295
+#: includes/class-zinn-order-updates-optin.php:301
 msgid "Too many sign-ups from here. Please wait a few minutes and try again."
 msgstr "ఇక్కడి నుండి చాలా ఎక్కువ సైన్-అప్‌లు జరిగాయి. దయచేసి కొన్ని నిమిషాలు వేచి ఉండి, మళ్లీ ప్రయత్నించండి."
 
-#: includes/class-zinn-order-updates-optin.php:297
+#: includes/class-zinn-order-updates-optin.php:303
 msgid "We could not save your sign-up. Please check your number and try again."
 msgstr "మేము మీ సైన్-అప్‌ను భద్రపరచలేకపోయాము. దయచేసి మీ నంబర్‌ను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి."
 
 #. translators: URL slug of the My Account tab where shoppers manage their text messages. Lower case, no spaces.
-#: includes/class-zinn-order-updates-preferences.php:98
+#: includes/class-zinn-order-updates-preferences.php:102
 msgctxt "my account endpoint slug"
 msgid "messages"
 msgstr "సందేశాలు"
 
-#: includes/class-zinn-order-updates-preferences.php:150
+#: includes/class-zinn-order-updates-preferences.php:154
 msgid "Messages"
 msgstr "సందేశాలు"
 
-#: includes/class-zinn-order-updates-preferences.php:316
+#: includes/class-zinn-order-updates-preferences.php:320
 msgid "Text me updates about my orders"
 msgstr "నా ఆర్డర్‌ల గురించిన అప్‌డేట్‌లను నాకు SMS ద్వారా పంపండి"
 
-#: includes/class-zinn-order-updates-preferences.php:318
+#: includes/class-zinn-order-updates-preferences.php:322
 msgid "Text me offers and news from this store"
 msgstr "ఈ స్టోర్ నుండి ఆఫర్‌లు మరియు వార్తలను నాకు SMS చేయండి"
 
-#: includes/class-zinn-order-updates-preferences.php:320
+#: includes/class-zinn-order-updates-preferences.php:324
 msgid "Send me offers and news from this store on WhatsApp"
 msgstr "ఈ స్టోర్ నుండి ఆఫర్‌లు మరియు వార్తలను నాకు WhatsApp లో పంపండి"
 
-#: includes/class-zinn-order-updates-preferences.php:331
+#: includes/class-zinn-order-updates-preferences.php:335
 msgid "Order received"
 msgstr "ఆర్డర్ అందింది"
 
-#: includes/class-zinn-order-updates-preferences.php:332
+#: includes/class-zinn-order-updates-preferences.php:336
 msgid "Payment received"
 msgstr "చెల్లింపు అందింది"
 
-#: includes/class-zinn-order-updates-preferences.php:333
+#: includes/class-zinn-order-updates-preferences.php:337
 msgid "Order on hold"
 msgstr "ఆర్డర్ నిలిపివేయబడింది"
 
-#: includes/class-zinn-order-updates-preferences.php:334
+#: includes/class-zinn-order-updates-preferences.php:338
 msgid "Order shipped"
 msgstr "ఆర్డర్ పంపబడింది"
 
-#: includes/class-zinn-order-updates-preferences.php:335
+#: includes/class-zinn-order-updates-preferences.php:339
 msgid "Order completed"
 msgstr "ఆర్డర్ పూర్తయింది"
 
-#: includes/class-zinn-order-updates-preferences.php:336
+#: includes/class-zinn-order-updates-preferences.php:340
 msgid "Ready for pickup"
 msgstr "పికప్ కోసం సిద్ధంగా ఉంది"
 
-#: includes/class-zinn-order-updates-preferences.php:337
+#: includes/class-zinn-order-updates-preferences.php:341
 msgid "Payment failed"
 msgstr "చెల్లింపు విఫలమైంది"
 
-#: includes/class-zinn-order-updates-preferences.php:338
+#: includes/class-zinn-order-updates-preferences.php:342
 msgid "Order cancelled"
 msgstr "ఆర్డర్ రద్దు చేయబడింది"
 
-#: includes/class-zinn-order-updates-preferences.php:339
+#: includes/class-zinn-order-updates-preferences.php:343
 msgid "Order refunded"
 msgstr "ఆర్డర్ వాపసు చేయబడింది"
 
-#: includes/class-zinn-order-updates-preferences.php:341
+#: includes/class-zinn-order-updates-preferences.php:345
 msgid "Order update"
 msgstr "ఆర్డర్ అప్‌డేట్"
 
-#: includes/class-zinn-order-updates-preferences.php:348
+#: includes/class-zinn-order-updates-preferences.php:352
 msgid "Your message settings cover the mobile number on your orders with this store. Use the number from one of your orders."
 msgstr "మీ సందేశ సెట్టింగ్‌లు ఈ స్టోర్‌లోని మీ ఆర్డర్‌లలోని మొబైల్ నంబర్‌కు వర్తిస్తాయి. మీ ఆర్డర్‌లలో ఒకదాని నుండి నంబర్‌ను ఉపయోగించండి."
 
-#: includes/class-zinn-order-updates-preferences.php:358
+#: includes/class-zinn-order-updates-preferences.php:362
 msgid "Your message settings are saved."
 msgstr "మీ సందేశ సెట్టింగ్‌లు భద్రపరచబడ్డాయి."
 
-#: includes/class-zinn-order-updates-preferences.php:359
+#: includes/class-zinn-order-updates-preferences.php:363
 msgid "Done. This store will not send you any more messages."
 msgstr "పూర్తయింది. ఈ స్టోర్ ఇకపై మీకు ఎలాంటి సందేశాలను పంపదు."
 
-#: includes/class-zinn-order-updates-preferences.php:360
+#: includes/class-zinn-order-updates-preferences.php:364
 msgid "Please enter a mobile number with its country code, for example +44 7700 900123."
 msgstr "దయచేసి దేశం కోడ్‌తో కూడిన మొబైల్ నంబర్‌ను నమోదు చేయండి, ఉదాహరణకు +44 7700 900123."
 
-#: includes/class-zinn-order-updates-preferences.php:361
+#: includes/class-zinn-order-updates-preferences.php:365
 msgid "We could not save your settings just now. Please try again in a minute."
 msgstr "మేము ఇప్పుడే మీ సెట్టింగ్‌లను సేవ్ చేయలేకపోయాము. దయచేసి ఒక నిమిషంలో మళ్లీ ప్రయత్నించండి."
 
-#: includes/class-zinn-order-updates-preferences.php:383
+#: includes/class-zinn-order-updates-preferences.php:387
 msgid "Your message settings cannot be shown just now. Please try again in a minute."
 msgstr "మీ సందేశ సెట్టింగ్‌లు ప్రస్తుతం చూపబడటం లేదు. దయచేసి ఒక నిమిషం తర్వాత మళ్లీ ప్రయత్నించండి."
 
-#: includes/class-zinn-order-updates-preferences.php:391
+#: includes/class-zinn-order-updates-preferences.php:395
 msgid "Messages from this store"
 msgstr "ఈ స్టోర్ నుండి సందేశాలు"
 
-#: includes/class-zinn-order-updates-preferences.php:398
+#: includes/class-zinn-order-updates-preferences.php:402
 msgid "Save"
 msgstr "భద్రపరుచు"
 
-#: includes/class-zinn-order-updates-preferences.php:399
+#: includes/class-zinn-order-updates-preferences.php:403
 msgid "Stop all messages"
 msgstr "అన్ని సందేశాలను ఆపండి"
 
-#: includes/class-zinn-order-updates-preferences.php:401
+#: includes/class-zinn-order-updates-preferences.php:405
 msgid "Recent messages"
 msgstr "ఇటీవలి సందేశాలు"
 
-#: includes/class-zinn-order-updates-preferences.php:404
+#: includes/class-zinn-order-updates-preferences.php:408
 msgid "This store has not sent you any messages yet."
 msgstr "ఈ స్టోర్ మీకు ఇంకా ఎలాంటి సందేశాలను పంపలేదు."
 
 #. translators: 1: what the message was about, e.g. "Order shipped", 2: the order number, 3: the date it was sent.
-#: includes/class-zinn-order-updates-preferences.php:413
+#: includes/class-zinn-order-updates-preferences.php:417
 #, php-format
 msgid "%1$s, order %2$s, %3$s"
 msgstr "%1$s, ఆర్డర్ %2$s, %3$s"
 
-#: includes/class-zinn-order-updates-preferences.php:441
+#: includes/class-zinn-order-updates-preferences.php:445
 msgid "Sign in to manage the messages this store sends you."
 msgstr "ఈ స్టోర్ మీకు పంపే సందేశాలను నిర్వహించడానికి సైన్ ఇన్ చేయండి."
 
-#: includes/class-zinn-order-updates-preferences.php:544
-#: includes/class-zinn-order-updates-preferences.php:558
+#: includes/class-zinn-order-updates-preferences.php:570
+#: includes/class-zinn-order-updates-preferences.php:584
 msgid "Zinn® message settings"
 msgstr "Zinn® సందేశ సెట్టింగ్‌లు"
 
-#: includes/class-zinn-order-updates-preferences.php:559
+#: includes/class-zinn-order-updates-preferences.php:585
 msgid "Lets a signed-in shopper change the text messages your store sends them, stop them all, and see the last 20."
 msgstr "సైన్ ఇన్ చేసిన కొనుగోలుదారు మీ స్టోర్ వారికి పంపే వచన సందేశాలను మార్చడానికి, వాటన్నింటినీ ఆపివేయడానికి మరియు చివరి 20 సందేశాలను చూడటానికి అనుమతిస్తుంది."
 

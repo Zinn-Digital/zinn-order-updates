@@ -417,232 +417,232 @@ msgstr "La tua risposta"
 msgid "Send reply"
 msgstr "Invia risposta"
 
-#: includes/class-zinn-order-updates-optin.php:85
+#: includes/class-zinn-order-updates-optin.php:91
 msgid "Zinn Digital®"
 msgstr "Zinn Digital®"
 
-#: includes/class-zinn-order-updates-optin.php:130
+#: includes/class-zinn-order-updates-optin.php:136
 msgid "Zinn® SMS and WhatsApp sign-up"
 msgstr "Iscrizione via SMS e WhatsApp a Zinn®"
 
-#: includes/class-zinn-order-updates-optin.php:139
+#: includes/class-zinn-order-updates-optin.php:145
 msgid "Lets visitors sign up for offers and news by SMS or WhatsApp. Unticked by default; marketing only."
 msgstr "Consente ai visitatori di iscriversi a offerte e notizie tramite SMS o WhatsApp. Deselezionato per impostazione predefinita; solo marketing."
 
-#: includes/class-zinn-order-updates-optin.php:140
+#: includes/class-zinn-order-updates-optin.php:146
 msgid "Sign-up settings"
 msgstr "Impostazioni di registrazione"
 
-#: includes/class-zinn-order-updates-optin.php:141
+#: includes/class-zinn-order-updates-optin.php:147
 msgid "Channel"
 msgstr "Canale"
 
-#: includes/class-zinn-order-updates-optin.php:145
-#: includes/class-zinn-order-updates-optin.php:259
+#: includes/class-zinn-order-updates-optin.php:151
+#: includes/class-zinn-order-updates-optin.php:265
 msgid "SMS"
 msgstr "SMS"
 
-#: includes/class-zinn-order-updates-optin.php:149
-#: includes/class-zinn-order-updates-optin.php:260
+#: includes/class-zinn-order-updates-optin.php:155
+#: includes/class-zinn-order-updates-optin.php:266
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: includes/class-zinn-order-updates-optin.php:153
+#: includes/class-zinn-order-updates-optin.php:159
 msgid "Visitor chooses SMS or WhatsApp"
 msgstr "Il visitatore sceglie SMS o WhatsApp"
 
-#: includes/class-zinn-order-updates-optin.php:162
+#: includes/class-zinn-order-updates-optin.php:168
 msgid "Zinn® SMS offers consent"
 msgstr "Consenso alle offerte via SMS di Zinn®"
 
-#: includes/class-zinn-order-updates-optin.php:162
+#: includes/class-zinn-order-updates-optin.php:168
 msgid "Zinn® WhatsApp offers consent"
 msgstr "Consenso alle offerte Zinn® su WhatsApp"
 
-#: includes/class-zinn-order-updates-optin.php:163
+#: includes/class-zinn-order-updates-optin.php:169
 msgid "Records a marketing opt-in in Zinn® Campaigns for the phone number in this form."
 msgstr "Registra un'adesione di marketing in Zinn® Campaigns per il numero di telefono in questo modulo."
 
-#: includes/class-zinn-order-updates-optin.php:184
+#: includes/class-zinn-order-updates-optin.php:190
 msgid "Send me offers and news on WhatsApp to this number. Optional; unsubscribe any time."
 msgstr "Inviami offerte e novità su WhatsApp a questo numero. Facoltativo; puoi annullare l'iscrizione in qualsiasi momento."
 
-#: includes/class-zinn-order-updates-optin.php:185
+#: includes/class-zinn-order-updates-optin.php:191
 msgid "Send me offers and news by SMS to this number. Optional; unsubscribe any time by replying STOP. Message and data rates may apply."
 msgstr "Inviami offerte e novità tramite SMS a questo numero. Facoltativo; annulla l'iscrizione in qualsiasi momento rispondendo STOP. Potrebbero essere applicati costi di messaggistica e traffico dati."
 
-#: includes/class-zinn-order-updates-optin.php:243
+#: includes/class-zinn-order-updates-optin.php:249
 msgid "Connect this store to Zinn® Campaigns to show this sign-up form."
 msgstr "Collega questo negozio a Zinn® Campaigns per mostrare questo modulo di iscrizione."
 
-#: includes/class-zinn-order-updates-optin.php:255
-#: includes/class-zinn-order-updates-preferences.php:389
+#: includes/class-zinn-order-updates-optin.php:261
+#: includes/class-zinn-order-updates-preferences.php:393
 msgid "Mobile number"
 msgstr "Numero di cellulare"
 
-#: includes/class-zinn-order-updates-optin.php:258
+#: includes/class-zinn-order-updates-optin.php:264
 msgid "How should we send them?"
 msgstr "Come dovremmo inviarli?"
 
-#: includes/class-zinn-order-updates-optin.php:261
-#: includes/class-zinn-order-updates-optin.php:402
+#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:408
 msgid "Send me offers and news by the channel I chose above. Optional; unsubscribe any time."
 msgstr "Inviami offerte e novità tramite il canale che ho scelto sopra. Facoltativo; puoi annullare l'iscrizione in qualsiasi momento."
 
-#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:273
 msgid "Leave this empty"
 msgstr "Lascia vuoto questo campo"
 
-#: includes/class-zinn-order-updates-optin.php:275
+#: includes/class-zinn-order-updates-optin.php:281
 msgid "Sign up"
 msgstr "Registrati"
 
-#: includes/class-zinn-order-updates-optin.php:287
+#: includes/class-zinn-order-updates-optin.php:293
 msgid "Thank you, you are signed up. You can unsubscribe any time."
 msgstr "Grazie, ti sei registrato. Puoi annullare l'iscrizione in qualsiasi momento."
 
-#: includes/class-zinn-order-updates-optin.php:289
+#: includes/class-zinn-order-updates-optin.php:295
 msgid "Please enter your mobile number with its country code, for example +44 7700 900123."
 msgstr "Inserisci il tuo numero di cellulare comprensivo di prefisso internazionale, ad esempio +44 7700 900123."
 
-#: includes/class-zinn-order-updates-optin.php:291
+#: includes/class-zinn-order-updates-optin.php:297
 msgid "Please tick the box to agree."
 msgstr "Spunta la casella per accettare."
 
-#: includes/class-zinn-order-updates-optin.php:293
+#: includes/class-zinn-order-updates-optin.php:299
 msgid "This form was open for a long time. Please reload the page and send it again."
 msgstr "Questo modulo è rimasto aperto a lungo. Ricarica la pagina e invialo di nuovo."
 
-#: includes/class-zinn-order-updates-optin.php:295
+#: includes/class-zinn-order-updates-optin.php:301
 msgid "Too many sign-ups from here. Please wait a few minutes and try again."
 msgstr "Troppe registrazioni da qui. Attendi qualche minuto e riprova."
 
-#: includes/class-zinn-order-updates-optin.php:297
+#: includes/class-zinn-order-updates-optin.php:303
 msgid "We could not save your sign-up. Please check your number and try again."
 msgstr "Non è stato possibile salvare la tua registrazione. Controlla il tuo numero e riprova."
 
 #. translators: URL slug of the My Account tab where shoppers manage their text messages. Lower case, no spaces.
-#: includes/class-zinn-order-updates-preferences.php:98
+#: includes/class-zinn-order-updates-preferences.php:102
 msgctxt "my account endpoint slug"
 msgid "messages"
 msgstr "Messaggi"
 
-#: includes/class-zinn-order-updates-preferences.php:150
+#: includes/class-zinn-order-updates-preferences.php:154
 msgid "Messages"
 msgstr "Messaggi"
 
-#: includes/class-zinn-order-updates-preferences.php:316
+#: includes/class-zinn-order-updates-preferences.php:320
 msgid "Text me updates about my orders"
 msgstr "Inviami aggiornamenti sui miei ordini via SMS"
 
-#: includes/class-zinn-order-updates-preferences.php:318
+#: includes/class-zinn-order-updates-preferences.php:322
 msgid "Text me offers and news from this store"
 msgstr "Inviami offerte e novità da questo negozio tramite SMS"
 
-#: includes/class-zinn-order-updates-preferences.php:320
+#: includes/class-zinn-order-updates-preferences.php:324
 msgid "Send me offers and news from this store on WhatsApp"
 msgstr "Inviami offerte e novità da questo negozio su WhatsApp"
 
-#: includes/class-zinn-order-updates-preferences.php:331
+#: includes/class-zinn-order-updates-preferences.php:335
 msgid "Order received"
 msgstr "Ordine ricevuto"
 
-#: includes/class-zinn-order-updates-preferences.php:332
+#: includes/class-zinn-order-updates-preferences.php:336
 msgid "Payment received"
 msgstr "Pagamento ricevuto"
 
-#: includes/class-zinn-order-updates-preferences.php:333
+#: includes/class-zinn-order-updates-preferences.php:337
 msgid "Order on hold"
 msgstr "Ordine in attesa"
 
-#: includes/class-zinn-order-updates-preferences.php:334
+#: includes/class-zinn-order-updates-preferences.php:338
 msgid "Order shipped"
 msgstr "Ordine spedito"
 
-#: includes/class-zinn-order-updates-preferences.php:335
+#: includes/class-zinn-order-updates-preferences.php:339
 msgid "Order completed"
 msgstr "Ordine completato"
 
-#: includes/class-zinn-order-updates-preferences.php:336
+#: includes/class-zinn-order-updates-preferences.php:340
 msgid "Ready for pickup"
 msgstr "Pronto per il ritiro"
 
-#: includes/class-zinn-order-updates-preferences.php:337
+#: includes/class-zinn-order-updates-preferences.php:341
 msgid "Payment failed"
 msgstr "Pagamento non riuscito"
 
-#: includes/class-zinn-order-updates-preferences.php:338
+#: includes/class-zinn-order-updates-preferences.php:342
 msgid "Order cancelled"
 msgstr "Ordine annullato"
 
-#: includes/class-zinn-order-updates-preferences.php:339
+#: includes/class-zinn-order-updates-preferences.php:343
 msgid "Order refunded"
 msgstr "Ordine rimborsato"
 
-#: includes/class-zinn-order-updates-preferences.php:341
+#: includes/class-zinn-order-updates-preferences.php:345
 msgid "Order update"
 msgstr "Aggiornamento ordine"
 
-#: includes/class-zinn-order-updates-preferences.php:348
+#: includes/class-zinn-order-updates-preferences.php:352
 msgid "Your message settings cover the mobile number on your orders with this store. Use the number from one of your orders."
 msgstr "Le tue impostazioni dei messaggi coprono il numero di cellulare presente nei tuoi ordini in questo negozio. Usa il numero di uno dei tuoi ordini."
 
-#: includes/class-zinn-order-updates-preferences.php:358
+#: includes/class-zinn-order-updates-preferences.php:362
 msgid "Your message settings are saved."
 msgstr "Le tue impostazioni dei messaggi sono state salvate."
 
-#: includes/class-zinn-order-updates-preferences.php:359
+#: includes/class-zinn-order-updates-preferences.php:363
 msgid "Done. This store will not send you any more messages."
 msgstr "Fatto. Questo negozio non ti invierà più messaggi."
 
-#: includes/class-zinn-order-updates-preferences.php:360
+#: includes/class-zinn-order-updates-preferences.php:364
 msgid "Please enter a mobile number with its country code, for example +44 7700 900123."
 msgstr "Inserisci un numero di cellulare comprensivo di prefisso internazionale, ad esempio +44 7700 900123."
 
-#: includes/class-zinn-order-updates-preferences.php:361
+#: includes/class-zinn-order-updates-preferences.php:365
 msgid "We could not save your settings just now. Please try again in a minute."
 msgstr "Non è stato possibile salvare le tue impostazioni in questo momento. Riprova tra un minuto."
 
-#: includes/class-zinn-order-updates-preferences.php:383
+#: includes/class-zinn-order-updates-preferences.php:387
 msgid "Your message settings cannot be shown just now. Please try again in a minute."
 msgstr "Non è possibile visualizzare le tue impostazioni dei messaggi in questo momento. Riprova tra un minuto."
 
-#: includes/class-zinn-order-updates-preferences.php:391
+#: includes/class-zinn-order-updates-preferences.php:395
 msgid "Messages from this store"
 msgstr "Messaggi da questo negozio"
 
-#: includes/class-zinn-order-updates-preferences.php:398
+#: includes/class-zinn-order-updates-preferences.php:402
 msgid "Save"
 msgstr "Salva"
 
-#: includes/class-zinn-order-updates-preferences.php:399
+#: includes/class-zinn-order-updates-preferences.php:403
 msgid "Stop all messages"
 msgstr "Interrompi tutti i messaggi"
 
-#: includes/class-zinn-order-updates-preferences.php:401
+#: includes/class-zinn-order-updates-preferences.php:405
 msgid "Recent messages"
 msgstr "Messaggi recenti"
 
-#: includes/class-zinn-order-updates-preferences.php:404
+#: includes/class-zinn-order-updates-preferences.php:408
 msgid "This store has not sent you any messages yet."
 msgstr "Questo negozio non ti ha ancora inviato alcun messaggio."
 
 #. translators: 1: what the message was about, e.g. "Order shipped", 2: the order number, 3: the date it was sent.
-#: includes/class-zinn-order-updates-preferences.php:413
+#: includes/class-zinn-order-updates-preferences.php:417
 #, php-format
 msgid "%1$s, order %2$s, %3$s"
 msgstr "%1$s, ordine %2$s, %3$s"
 
-#: includes/class-zinn-order-updates-preferences.php:441
+#: includes/class-zinn-order-updates-preferences.php:445
 msgid "Sign in to manage the messages this store sends you."
 msgstr "Accedi per gestire i messaggi che questo negozio ti invia."
 
-#: includes/class-zinn-order-updates-preferences.php:544
-#: includes/class-zinn-order-updates-preferences.php:558
+#: includes/class-zinn-order-updates-preferences.php:570
+#: includes/class-zinn-order-updates-preferences.php:584
 msgid "Zinn® message settings"
 msgstr "Impostazioni messaggi di Zinn®"
 
-#: includes/class-zinn-order-updates-preferences.php:559
+#: includes/class-zinn-order-updates-preferences.php:585
 msgid "Lets a signed-in shopper change the text messages your store sends them, stop them all, and see the last 20."
 msgstr "Consente a un acquirente connesso di modificare gli SMS che il tuo negozio gli invia, di interromperli tutti e di visualizzare gli ultimi 20."
 

@@ -417,232 +417,232 @@ msgstr "ستاسو ځواب"
 msgid "Send reply"
 msgstr "ځواب لېږل"
 
-#: includes/class-zinn-order-updates-optin.php:85
+#: includes/class-zinn-order-updates-optin.php:91
 msgid "Zinn Digital®"
 msgstr "Zinn Digital®"
 
-#: includes/class-zinn-order-updates-optin.php:130
+#: includes/class-zinn-order-updates-optin.php:136
 msgid "Zinn® SMS and WhatsApp sign-up"
 msgstr "د Zinn® د SMS او WhatsApp نوم لیکنه"
 
-#: includes/class-zinn-order-updates-optin.php:139
+#: includes/class-zinn-order-updates-optin.php:145
 msgid "Lets visitors sign up for offers and news by SMS or WhatsApp. Unticked by default; marketing only."
 msgstr "لیدونکو ته اجازه ورکوي چې د SMS یا WhatsApp له لارې وړاندیزونو او خبرونو لپاره نوم لیکنه وکړي. په ډیفالټ ډول نښه شوی نه دی؛ یوازې د بازارموندنې لپاره."
 
-#: includes/class-zinn-order-updates-optin.php:140
+#: includes/class-zinn-order-updates-optin.php:146
 msgid "Sign-up settings"
 msgstr "د نوم لیکنې تنظیمات"
 
-#: includes/class-zinn-order-updates-optin.php:141
+#: includes/class-zinn-order-updates-optin.php:147
 msgid "Channel"
 msgstr "چینل"
 
-#: includes/class-zinn-order-updates-optin.php:145
-#: includes/class-zinn-order-updates-optin.php:259
+#: includes/class-zinn-order-updates-optin.php:151
+#: includes/class-zinn-order-updates-optin.php:265
 msgid "SMS"
 msgstr "ایس ایم ایس"
 
-#: includes/class-zinn-order-updates-optin.php:149
-#: includes/class-zinn-order-updates-optin.php:260
+#: includes/class-zinn-order-updates-optin.php:155
+#: includes/class-zinn-order-updates-optin.php:266
 msgid "WhatsApp"
-msgstr "واټس اپ"
+msgstr "WhatsApp"
 
-#: includes/class-zinn-order-updates-optin.php:153
+#: includes/class-zinn-order-updates-optin.php:159
 msgid "Visitor chooses SMS or WhatsApp"
 msgstr "لیدونکی SMS یا WhatsApp غوره کوي"
 
-#: includes/class-zinn-order-updates-optin.php:162
+#: includes/class-zinn-order-updates-optin.php:168
 msgid "Zinn® SMS offers consent"
 msgstr "د Zinn® د SMS وړاندیزونو رضایت"
 
-#: includes/class-zinn-order-updates-optin.php:162
+#: includes/class-zinn-order-updates-optin.php:168
 msgid "Zinn® WhatsApp offers consent"
 msgstr "د WhatsApp له لارې د Zinn® وړاندیزونو رضایت"
 
-#: includes/class-zinn-order-updates-optin.php:163
+#: includes/class-zinn-order-updates-optin.php:169
 msgid "Records a marketing opt-in in Zinn® Campaigns for the phone number in this form."
 msgstr "په دې فورمه کې د تلیفون شمیرې لپاره په Zinn® Campaigns کې د بازارموندنې رضایت ثبتوي."
 
-#: includes/class-zinn-order-updates-optin.php:184
+#: includes/class-zinn-order-updates-optin.php:190
 msgid "Send me offers and news on WhatsApp to this number. Optional; unsubscribe any time."
 msgstr "ما ته پدې شمېره په WhatsApp کې وړاندیزونه او خبرونه واستوئ. اختیاري؛ هر وخت ګډون لغوه کړئ."
 
-#: includes/class-zinn-order-updates-optin.php:185
+#: includes/class-zinn-order-updates-optin.php:191
 msgid "Send me offers and news by SMS to this number. Optional; unsubscribe any time by replying STOP. Message and data rates may apply."
 msgstr "ما ته په دې شمیره د SMS له لارې وړاندیزونه او خبرونه واستوئ. اختیاري دی؛ هر وخت د STOP په ځوابولو سره ګډون لغوه کړئ. د پیغام او ډیټا لګښتونه ممکن پلي شي."
 
-#: includes/class-zinn-order-updates-optin.php:243
+#: includes/class-zinn-order-updates-optin.php:249
 msgid "Connect this store to Zinn® Campaigns to show this sign-up form."
 msgstr "د دې نوم لیکنې فورمې ښودلو لپاره دا پلورنځی له Zinn® Campaigns سره وصل کړئ."
 
-#: includes/class-zinn-order-updates-optin.php:255
-#: includes/class-zinn-order-updates-preferences.php:389
+#: includes/class-zinn-order-updates-optin.php:261
+#: includes/class-zinn-order-updates-preferences.php:393
 msgid "Mobile number"
 msgstr "د ګرځنده ټلیفون شمېره"
 
-#: includes/class-zinn-order-updates-optin.php:258
+#: includes/class-zinn-order-updates-optin.php:264
 msgid "How should we send them?"
 msgstr "موږ باید دا څنګه واستوو؟"
 
-#: includes/class-zinn-order-updates-optin.php:261
-#: includes/class-zinn-order-updates-optin.php:402
+#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:408
 msgid "Send me offers and news by the channel I chose above. Optional; unsubscribe any time."
 msgstr "ما ته د هغه چینل له لارې وړاندیزونه او خبرونه راولېږئ چې ما پورته غوره کړی دی. اختیاري؛ تاسو هر وخت ګډون لغوه کولی شئ."
 
-#: includes/class-zinn-order-updates-optin.php:267
+#: includes/class-zinn-order-updates-optin.php:273
 msgid "Leave this empty"
 msgstr "دا تش پرېږدئ"
 
-#: includes/class-zinn-order-updates-optin.php:275
+#: includes/class-zinn-order-updates-optin.php:281
 msgid "Sign up"
 msgstr "نوم ليکنه وکړئ"
 
-#: includes/class-zinn-order-updates-optin.php:287
+#: includes/class-zinn-order-updates-optin.php:293
 msgid "Thank you, you are signed up. You can unsubscribe any time."
 msgstr "مننه، تاسو ثبت شوي یاست. تاسو کولی شئ هر وخت ګډون لغوه کړئ."
 
-#: includes/class-zinn-order-updates-optin.php:289
+#: includes/class-zinn-order-updates-optin.php:295
 msgid "Please enter your mobile number with its country code, for example +44 7700 900123."
 msgstr "مهرباني وکړئ د خپل هېواد له کوډ سره خپل ګرځنده شمېره داخل کړئ، د بېلګې په توګه +44 7700 900123."
 
-#: includes/class-zinn-order-updates-optin.php:291
+#: includes/class-zinn-order-updates-optin.php:297
 msgid "Please tick the box to agree."
 msgstr "د موافقې لپاره مهرباني وکړئ بکس په نښه کړئ."
 
-#: includes/class-zinn-order-updates-optin.php:293
+#: includes/class-zinn-order-updates-optin.php:299
 msgid "This form was open for a long time. Please reload the page and send it again."
 msgstr "دا فورمه د ډېر وخت لپاره خلاصه وه. مهرباني وکړئ پاڼه بیا پورته کړئ او بیا یې واستوئ."
 
-#: includes/class-zinn-order-updates-optin.php:295
+#: includes/class-zinn-order-updates-optin.php:301
 msgid "Too many sign-ups from here. Please wait a few minutes and try again."
 msgstr "له دې ځایه خورا ډېر نوم لیکنې شوي دي. مهرباني وکړئ څو دقیقې انتظار وکړئ او بیا هڅه وکړئ."
 
-#: includes/class-zinn-order-updates-optin.php:297
+#: includes/class-zinn-order-updates-optin.php:303
 msgid "We could not save your sign-up. Please check your number and try again."
 msgstr "موږ ونشو کړای ستاسو نوملیکنه خوندي کړو. مهرباني وکړئ خپله شمیره وګورئ او بیا هڅه وکړئ."
 
 #. translators: URL slug of the My Account tab where shoppers manage their text messages. Lower case, no spaces.
-#: includes/class-zinn-order-updates-preferences.php:98
+#: includes/class-zinn-order-updates-preferences.php:102
 msgctxt "my account endpoint slug"
 msgid "messages"
 msgstr "پیغامونه"
 
-#: includes/class-zinn-order-updates-preferences.php:150
+#: includes/class-zinn-order-updates-preferences.php:154
 msgid "Messages"
 msgstr "پيغامونه"
 
-#: includes/class-zinn-order-updates-preferences.php:316
+#: includes/class-zinn-order-updates-preferences.php:320
 msgid "Text me updates about my orders"
 msgstr "زما د فرمایشونو په اړه ماته تازه معلومات په پیغام کې راولېږئ"
 
-#: includes/class-zinn-order-updates-preferences.php:318
+#: includes/class-zinn-order-updates-preferences.php:322
 msgid "Text me offers and news from this store"
 msgstr "له دې پلورنځي څخه ما ته د وړاندیزونو او خبرونو پیغام واستوئ"
 
-#: includes/class-zinn-order-updates-preferences.php:320
+#: includes/class-zinn-order-updates-preferences.php:324
 msgid "Send me offers and news from this store on WhatsApp"
 msgstr "ما ته د دې پلورنځي وړاندیزونه او خبرونه پر WhatsApp واستوئ"
 
-#: includes/class-zinn-order-updates-preferences.php:331
+#: includes/class-zinn-order-updates-preferences.php:335
 msgid "Order received"
 msgstr "فرمایش ترلاسه شو"
 
-#: includes/class-zinn-order-updates-preferences.php:332
+#: includes/class-zinn-order-updates-preferences.php:336
 msgid "Payment received"
 msgstr "تادیه ترلاسه شوه"
 
-#: includes/class-zinn-order-updates-preferences.php:333
+#: includes/class-zinn-order-updates-preferences.php:337
 msgid "Order on hold"
 msgstr "فرمایش ځنډول شوی"
 
-#: includes/class-zinn-order-updates-preferences.php:334
+#: includes/class-zinn-order-updates-preferences.php:338
 msgid "Order shipped"
 msgstr "فرمایش واستول شو"
 
-#: includes/class-zinn-order-updates-preferences.php:335
+#: includes/class-zinn-order-updates-preferences.php:339
 msgid "Order completed"
 msgstr "فرمایش بشپړ شو"
 
-#: includes/class-zinn-order-updates-preferences.php:336
+#: includes/class-zinn-order-updates-preferences.php:340
 msgid "Ready for pickup"
 msgstr "د اخیستلو لپاره چمتو دی"
 
-#: includes/class-zinn-order-updates-preferences.php:337
+#: includes/class-zinn-order-updates-preferences.php:341
 msgid "Payment failed"
 msgstr "تادیه ناکامه شوه"
 
-#: includes/class-zinn-order-updates-preferences.php:338
+#: includes/class-zinn-order-updates-preferences.php:342
 msgid "Order cancelled"
 msgstr "فرمایش لغوه شو"
 
-#: includes/class-zinn-order-updates-preferences.php:339
+#: includes/class-zinn-order-updates-preferences.php:343
 msgid "Order refunded"
 msgstr "فرمایش بیرته ورکړل شو"
 
-#: includes/class-zinn-order-updates-preferences.php:341
+#: includes/class-zinn-order-updates-preferences.php:345
 msgid "Order update"
 msgstr "د امر تازه کول"
 
-#: includes/class-zinn-order-updates-preferences.php:348
+#: includes/class-zinn-order-updates-preferences.php:352
 msgid "Your message settings cover the mobile number on your orders with this store. Use the number from one of your orders."
 msgstr "ستاسو د پیغام تنظیمات په دې پلورنځي کې ستاسو په سپارښتنو کې شامل ګرځنده شمېره پوښي. د خپلو سپارښتنو له ډلې څخه د یوې شمېره وکاروئ."
 
-#: includes/class-zinn-order-updates-preferences.php:358
+#: includes/class-zinn-order-updates-preferences.php:362
 msgid "Your message settings are saved."
 msgstr "ستاسو د پیغام ترتیبات خوندي شول."
 
-#: includes/class-zinn-order-updates-preferences.php:359
+#: includes/class-zinn-order-updates-preferences.php:363
 msgid "Done. This store will not send you any more messages."
 msgstr "بشپړ شو. دا پلورنځی به تاسو ته نور پیغامونه ونه لیږي."
 
-#: includes/class-zinn-order-updates-preferences.php:360
+#: includes/class-zinn-order-updates-preferences.php:364
 msgid "Please enter a mobile number with its country code, for example +44 7700 900123."
 msgstr "مهرباني وکړئ د خپل هېواد له کوډ سره د موبایل شمېره دننه کړئ، د بېلګې په توګه +44 7700 900123."
 
-#: includes/class-zinn-order-updates-preferences.php:361
+#: includes/class-zinn-order-updates-preferences.php:365
 msgid "We could not save your settings just now. Please try again in a minute."
 msgstr "موږ اوس ستاسو امستنې خوندي نه کړای شوې. مهرباني وکړئ یوه دقیقه وروسته بیا هڅه وکړئ."
 
-#: includes/class-zinn-order-updates-preferences.php:383
+#: includes/class-zinn-order-updates-preferences.php:387
 msgid "Your message settings cannot be shown just now. Please try again in a minute."
 msgstr "ستاسو د پیغام ترتیبات اوس نشي ښودل کیدی. مهرباني وکړئ یوه دقیقه وروسته بیا هڅه وکړئ."
 
-#: includes/class-zinn-order-updates-preferences.php:391
+#: includes/class-zinn-order-updates-preferences.php:395
 msgid "Messages from this store"
 msgstr "د دې پلورنځي پیغامونه"
 
-#: includes/class-zinn-order-updates-preferences.php:398
+#: includes/class-zinn-order-updates-preferences.php:402
 msgid "Save"
 msgstr "خوندي کول"
 
-#: includes/class-zinn-order-updates-preferences.php:399
+#: includes/class-zinn-order-updates-preferences.php:403
 msgid "Stop all messages"
 msgstr "ټول پيغامونه ودروئ"
 
-#: includes/class-zinn-order-updates-preferences.php:401
+#: includes/class-zinn-order-updates-preferences.php:405
 msgid "Recent messages"
 msgstr "وروستي پیغامونه"
 
-#: includes/class-zinn-order-updates-preferences.php:404
+#: includes/class-zinn-order-updates-preferences.php:408
 msgid "This store has not sent you any messages yet."
 msgstr "دې پلورنځي تاسو ته تراوسه کوم پیغام نه دی استولی."
 
 #. translators: 1: what the message was about, e.g. "Order shipped", 2: the order number, 3: the date it was sent.
-#: includes/class-zinn-order-updates-preferences.php:413
+#: includes/class-zinn-order-updates-preferences.php:417
 #, php-format
 msgid "%1$s, order %2$s, %3$s"
 msgstr "%1$s، فرمایش %2$s، %3$s"
 
-#: includes/class-zinn-order-updates-preferences.php:441
+#: includes/class-zinn-order-updates-preferences.php:445
 msgid "Sign in to manage the messages this store sends you."
 msgstr "د هغو پیغامونو اداره کولو لپاره ننوځئ چې دا پلورنځی تاسو ته لیږي."
 
-#: includes/class-zinn-order-updates-preferences.php:544
-#: includes/class-zinn-order-updates-preferences.php:558
+#: includes/class-zinn-order-updates-preferences.php:570
+#: includes/class-zinn-order-updates-preferences.php:584
 msgid "Zinn® message settings"
 msgstr "د Zinn® پیغام تنظیمات"
 
-#: includes/class-zinn-order-updates-preferences.php:559
+#: includes/class-zinn-order-updates-preferences.php:585
 msgid "Lets a signed-in shopper change the text messages your store sends them, stop them all, and see the last 20."
 msgstr "ننوتلي پیرودونکي ته اجازه ورکوي چې هغه متني پیغامونه بدل کړي چې ستاسو پلورنځی ورته لیږي، ټول بند کړي، او وروستي ۲۰ وګوري."
 
