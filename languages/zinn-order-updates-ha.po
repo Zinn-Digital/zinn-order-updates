@@ -161,6 +161,7 @@ msgid "Connected"
 msgstr "An haɗa"
 
 #: includes/class-zinn-order-updates-admin.php:155
+#: includes/class-zinn-order-updates-promo.php:665
 msgid "Zinn® Campaigns"
 msgstr "Zinn® Campaigns"
 
@@ -685,21 +686,89 @@ msgstr "Bakuncin Zinn® na WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, ajiyar bayanai ta yau da kullum, canja wurin shafi kyauta da kuma allon sarrafawa da aka gina domin mutanen da ke gudanar da shafuka fiye da daya."
 
-#: includes/class-zinn-order-updates-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Kasuwar Zinn®"
+#: includes/class-zinn-order-updates-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: saya da sayar da shafukan yanar gizo"
 
-#: includes/class-zinn-order-updates-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Sayi kuma sayar da kafaffun shafukan yanar gizo, yankuna da wuraren sanya hanyoyin haɗi, tare da ajiye kuɗin lafiya har sai ɓangarorin biyu sun gamsu."
+#: includes/class-zinn-order-updates-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Sayi da sayar da kafafan shafukan yanar gizo, kasuwancin intanet da yankuna a Zinn Hub®."
 
-#: includes/class-zinn-order-updates-promo.php:617
+#: includes/class-zinn-order-updates-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ɗauki mutanen da suka maida wannan sana'arsu"
 
-#: includes/class-zinn-order-updates-promo.php:618
+#: includes/class-zinn-order-updates-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Kasuwar mu ta duniya ta 'yan kasuwa masu zaman kansu: bincika ayyuka sama da 10,000 da aka shirya daga marubuta, masu ƙira, masu haɓakawa da ƙwararrun SEO, ko kuma sanya aiki don su yi tayi."
+
+#: includes/class-zinn-order-updates-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "Matukin Jirgi Mai Sarrafa Kansa na SEO: SEO da aka yi muku"
+
+#: includes/class-zinn-order-updates-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Jerori, rubutun baki, hanyoyin haɗi da rahotannin wata-wata, an sarrafa muku."
+
+#: includes/class-zinn-order-updates-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Kula da bayyanar AI"
+
+#: includes/class-zinn-order-updates-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Duba ko ChatGPT, Gemini da sauran mataimakan AI suna ba da shawarar shafinku, da abin da za a gyara."
+
+#: includes/class-zinn-order-updates-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO Matukin Jirgi Na atomatik"
+
+#: includes/class-zinn-order-updates-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "Cikakken SEO da ganuwa ta AI da aka shirya muku: jeri, hanyoyin haɗi da ambaton AI. Ana maraba da kowane fanni."
+
+#: includes/class-zinn-order-updates-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Kamfen na AI na imel, SMS da WhatsApp, kowane lamba a cikin yarenta a mafi kyawun lokacinta."
+
+#: includes/class-zinn-order-updates-promo.php:670
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-order-updates-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Tsara, rubuta kuma wallafa rubututtuka zuwa kowace kafar sada zumunta daga kalanda ɗaya, tare da AI."
+
+#: includes/class-zinn-order-updates-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-order-updates-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Hosting ɗin manhaja kyauta: tura ma'ajiyar Git ko akwati zuwa adireshin HTTPS na kai-tsaye tare da domain ɗinku na kanku."
+
+#: includes/class-zinn-order-updates-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Sabis na gajimare na Zinn®"
+
+#: includes/class-zinn-order-updates-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Sabis na gajimare tare da damar tushe, kariyar intanet da kariya daga DDoS."
+
+#: includes/class-zinn-order-updates-promo.php:685
+msgid "Zinn® domains"
+msgstr "Yankunan Zinn®"
+
+#: includes/class-zinn-order-updates-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Yi rijista kuma canja wurin yankuna, tare da sarrafa DNS a wuri guda."
+
+#: includes/class-zinn-order-updates-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Mafi Kyawun Manyan Fayiloli na Kaddamarwa"
+
+#: includes/class-zinn-order-updates-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Kowane kundin ƙaddamarwa a cikin teburi ɗaya, tare da Domain Rating, cunkoso, farashi da nau'in mahada."
 
 #: includes/class-zinn-order-updates-updater.php:253
 msgid "See the Zinn Digital® release notes."

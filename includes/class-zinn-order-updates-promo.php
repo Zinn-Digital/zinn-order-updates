@@ -565,9 +565,12 @@ final class Zinn_Order_Updates_Promo {
 		}
 
 		$offers[] = array(
+			// ⛔ The label names the page it lands on (V1PROMO r3, 2026-12-22): `/buy-websites/` is
+			// Zinn Hub®'s "Buy & sell websites, online businesses and domains" page, not a
+			// generic marketplace and not link placements.
 			'url'   => 'https://zinnhub.com/buy-websites/',
-			'title' => __( 'The Zinn® marketplace', 'zinn-order-updates' ),
-			'body'  => __( 'Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy.', 'zinn-order-updates' ),
+			'title' => __( 'Zinn Hub®: buy and sell websites', 'zinn-order-updates' ),
+			'body'  => __( 'Buy and sell established websites, online businesses and domains on Zinn Hub®.', 'zinn-order-updates' ),
 		);
 
 		// ⛔⛔ `/zinns/` AND NOT THE HOMEPAGE, AND THE WORDS ARE THE SITE'S OWN. Measured by
@@ -618,6 +621,10 @@ final class Zinn_Order_Updates_Promo {
 			'body'  => __( 'Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid.', 'zinn-order-updates' ),
 		);
 
+		// ⭐ Our other products (owner, chat 2026-12-22 "Sidebar + cards", V1PROMO r3). Every URL
+		// measured 200 on 2026-12-22 and each title follows the page it lands on.
+		$offers = array_merge( $offers, self::other_products() );
+
 		?>
 		<ul>
 			<?php foreach ( $offers as $offer ) : ?>
@@ -629,6 +636,61 @@ final class Zinn_Order_Updates_Promo {
 			<?php endforeach; ?>
 		</ul>
 		<?php
+	}
+
+	/**
+	 * Our other products, one row each: url, title, body.
+	 *
+	 * @return array<int,array<string,string>>
+	 */
+	public static function other_products(): array {
+		return array(
+			array(
+				'url'   => 'https://zinndigital.com/seo-autopilot',
+				'title' => __( 'SEO Autopilot: done-for-you SEO', 'zinn-order-updates' ),
+				'body'  => __( 'Listings, guest posts, links and monthly reports, handled for you.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://zinndigital.com/features/ai-visibility',
+				'title' => __( 'AI visibility monitoring', 'zinn-order-updates' ),
+				'body'  => __( 'See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://ranklume.com',
+				'title' => __( 'RankLume SEO Autopilot', 'zinn-order-updates' ),
+				'body'  => __( 'Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://zinncampaigns.com',
+				'title' => __( 'Zinn® Campaigns', 'zinn-order-updates' ),
+				'body'  => __( 'AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://zinnsocial.com',
+				'title' => __( 'Zinn® Social', 'zinn-order-updates' ),
+				'body'  => __( 'Plan, write and publish posts to every social network from one calendar, with AI.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://zinndeploy.com',
+				'title' => __( 'Zinn® Deploy', 'zinn-order-updates' ),
+				'body'  => __( 'Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://zinndigital.com/hosting/cloud',
+				'title' => __( 'Zinn® cloud servers', 'zinn-order-updates' ),
+				'body'  => __( 'Cloud servers with root access, a firewall and DDoS protection.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://zinndigital.com/domains',
+				'title' => __( 'Zinn® domains', 'zinn-order-updates' ),
+				'body'  => __( 'Register and transfer domains, with DNS managed in the same place.', 'zinn-order-updates' ),
+			),
+			array(
+				'url'   => 'https://bestlaunchdirectories.com',
+				'title' => __( 'Best Launch Directories', 'zinn-order-updates' ),
+				'body'  => __( 'Every launch directory in one table, with Domain Rating, traffic, pricing and link type.', 'zinn-order-updates' ),
+			),
+		);
 	}
 
 	/**
