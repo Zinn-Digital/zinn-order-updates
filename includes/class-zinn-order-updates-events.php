@@ -18,11 +18,16 @@ defined( 'ABSPATH' ) || exit;
 final class Zinn_Order_Updates_Events {
 
 	public const OPTIN_META = '_zinn_ou_sms_updates';
-	public const FIELD      = 'zinn_ou_sms_updates';
-	public const BLOCK_ID   = 'zinn-ou/sms-updates';
-	public const HOOK       = 'zinn_order_updates_send';
-	public const WORDING_V  = '1';
-	private const RETRIES   = 5;
+	// WooCommerce prints both names into the checkout page, so they carry no plugin name (DAY-0431).
+	public const FIELD    = 'order_msg_updates';
+	public const BLOCK_ID = 'order-msg/updates';
+	// The names before 0.2.21: a checkout page drawn earlier still posts the first, and orders
+	// placed earlier keep the shopper's answer under the second.
+	public const OLD_FIELD    = 'zinn_ou_sms_updates';
+	public const OLD_BLOCK_ID = 'zinn-ou/sms-updates';
+	public const HOOK         = 'zinn_order_updates_send';
+	public const WORDING_V    = '1';
+	private const RETRIES     = 5;
 
 	private const ZERO_DECIMAL  = array( 'BIF', 'CLP', 'DJF', 'GNF', 'ISK', 'JPY', 'KMF', 'KRW', 'PYG', 'RWF', 'UGX', 'VND', 'VUV', 'XAF', 'XOF', 'XPF' );
 	private const THREE_DECIMAL = array( 'BHD', 'IQD', 'JOD', 'KWD', 'LYD', 'OMR', 'TND' );
@@ -110,7 +115,7 @@ final class Zinn_Order_Updates_Events {
 	 */
 	public static function on_classic_checkout( $order ): void {
 		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- WooCommerce verified the checkout nonce.
-		$ticked = ! empty( $_POST[ self::FIELD ] );
+		$ticked = ! empty( $_POST[ self::FIELD ] ) || ! empty( $_POST[ self::OLD_FIELD ] );
 		if ( $ticked && is_object( $order ) && method_exists( $order, 'update_meta_data' ) ) {
 			$order->update_meta_data( self::OPTIN_META, 'yes' );
 		}
@@ -140,6 +145,11 @@ final class Zinn_Order_Updates_Events {
 	 */
 	public static function opted_in( $order ): bool {
 		if ( 'yes' === (string) $order->get_meta( self::OPTIN_META ) ) {
+			return true;
+		}
+		// WooCommerce's own storage key for an "order" checkout field; read directly, because the
+		// old field is no longer registered.
+		if ( ! empty( $order->get_meta( '_wc_other/' . self::OLD_BLOCK_ID ) ) ) {
 			return true;
 		}
 		if ( class_exists( '\Automattic\WooCommerce\Blocks\Package' ) && class_exists( '\Automattic\WooCommerce\Blocks\Domain\Services\CheckoutFields' ) ) {
